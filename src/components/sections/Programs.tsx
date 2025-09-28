@@ -3,7 +3,7 @@
 import type React from "react"
 import { useState } from "react"
 import { useInView } from "react-intersection-observer"
-import { Code, Users, Lightbulb, Briefcase, ChevronRight, Clock, MapPin } from "lucide-react"
+import { Code, Users, Lightbulb, Briefcase, ChevronRight, Clock, MapPin, Globe } from "lucide-react"
 import Card from "../ui/Card"
 import Button from "../ui/Button"
 import { cn } from "../../lib/utils"
@@ -14,72 +14,106 @@ const Programs: React.FC = () => {
 
   const programs = [
     {
-      id: "coding-bootcamp",
-      title: "Coding Bootcamp",
+      id: "workshops-bootcamps",
+      title: "Workshops & Bootcamps",
       icon: Code,
-      duration: "12 weeks",
+      duration: "2-12 weeks",
       location: "Online & In-person",
       description:
-        "Intensive full-stack development program covering modern web technologies, mobile development, and software engineering best practices.",
+        "Intensive hands-on training programs covering modern web technologies, mobile development, and software engineering best practices for African youth.",
       features: [
         "React, Node.js, Python, and mobile development",
         "Real-world project portfolio development",
         "Industry mentorship and career guidance",
         "Job placement assistance and networking",
       ],
-      stats: { graduates: "200+", placement: "85%", satisfaction: "4.9/5" },
+      stats: { participants: "500+", completion: "85%", satisfaction: "4.9/5" },
       color: "from-blue-500 to-purple-600",
     },
     {
-      id: "entrepreneurship",
-      title: "Tech Entrepreneurship",
+      id: "creativity-rooms",
+      title: "Creativity Rooms",
       icon: Lightbulb,
-      duration: "8 weeks",
-      location: "Hybrid",
+      duration: "Ongoing",
+      location: "Physical Spaces",
       description:
-        "Comprehensive program for aspiring tech entrepreneurs to build, launch, and scale innovative solutions addressing African challenges.",
+        "Dedicated creative spaces where young Africans can explore, innovate, and collaborate on technology solutions that address local challenges.",
       features: [
-        "Business model development and validation",
-        "Pitch deck creation and investor readiness",
-        "Legal and financial fundamentals",
-        "Access to seed funding opportunities",
+        "Open workspace for creative projects",
+        "Access to modern technology and tools",
+        "Collaborative environment for innovation",
+        "Mentorship and guidance from experts",
       ],
-      stats: { startups: "50+", funding: "$2M+", jobs: "300+" },
+      stats: { spaces: "10+", users: "200+", projects: "50+" },
       color: "from-green-500 to-teal-600",
     },
     {
-      id: "leadership",
-      title: "Digital Leadership",
+      id: "mentorship-accountability",
+      title: "Mentorship & Accountability",
       icon: Users,
-      duration: "6 weeks",
-      location: "Online",
+      duration: "6-12 months",
+      location: "Online & In-person",
       description:
-        "Leadership development program focusing on digital transformation, team management, and strategic thinking in the tech industry.",
+        "Structured mentorship program connecting African youth with experienced professionals for guidance, accountability, and career development.",
       features: [
-        "Digital transformation strategies",
-        "Remote team management skills",
-        "Strategic planning and execution",
-        "Personal branding and networking",
+        "One-on-one mentorship relationships",
+        "Regular accountability check-ins",
+        "Career guidance and skill development",
+        "Professional network building",
       ],
-      stats: { leaders: "150+", promotions: "60%", network: "500+" },
+      stats: { mentors: "100+", mentees: "300+", success: "90%" },
       color: "from-orange-500 to-red-600",
     },
     {
-      id: "internship",
-      title: "Tech Internship",
+      id: "school-visits",
+      title: "School & University Visits",
       icon: Briefcase,
-      duration: "3-6 months",
-      location: "Remote",
+      duration: "1-3 days",
+      location: "Educational Institutions",
       description:
-        "Hands-on internship program connecting students with leading African and international tech companies for real-world experience.",
+        "Outreach programs bringing technology education and inspiration directly to schools and universities across Africa.",
       features: [
-        "Placement with top tech companies",
-        "Mentorship from industry professionals",
-        "Skill development and certification",
-        "Potential for full-time employment",
+        "Interactive technology workshops",
+        "Career guidance and inspiration",
+        "Hands-on coding experiences",
+        "Scholarship and opportunity information",
       ],
-      stats: { interns: "300+", companies: "25+", conversion: "70%" },
+      stats: { schools: "50+", students: "5000+", impact: "95%" },
       color: "from-purple-500 to-pink-600",
+    },
+    {
+      id: "global-opportunities",
+      title: "Global Opportunities Access",
+      icon: Globe,
+      duration: "3-12 months",
+      location: "International",
+      description:
+        "Programs connecting African youth with global opportunities, internships, and educational experiences to expand their horizons.",
+      features: [
+        "International internship placements",
+        "Global educational opportunities",
+        "Cross-cultural exchange programs",
+        "International mentorship networks",
+      ],
+      stats: { opportunities: "100+", countries: "15+", participants: "200+" },
+      color: "from-indigo-500 to-blue-600",
+    },
+    {
+      id: "edtech-platform",
+      title: "EdTech Platform (Coming Soon)",
+      icon: Code,
+      duration: "Launching 2024",
+      location: "Online Platform",
+      description:
+        "Revolutionary educational technology platform designed specifically for African youth to access world-class tech education.",
+      features: [
+        "AI-powered personalized learning",
+        "Interactive coding challenges",
+        "Progress tracking and certification",
+        "Community features and collaboration",
+      ],
+      stats: { features: "50+", users: "Coming Soon", impact: "Revolutionary" },
+      color: "from-yellow-500 to-orange-600",
     },
   ]
 
